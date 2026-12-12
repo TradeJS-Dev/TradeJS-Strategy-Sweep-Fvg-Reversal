@@ -1,0 +1,42 @@
+{
+  "schema": "tradejs-ridge-net-pnl-research/v1",
+  "runId": "202612080037-d224e450",
+  "discoveryExportSha256": "fa51f3e94bbdee028ce2005f608bbc9d9f3f4ff0049b9cd9cf5b2fdc52302cfc",
+  "cutoff": 1774331100000,
+  "fittedRows": 416,
+  "fittedEvents": 372,
+  "missingFeatures": 0,
+  "featureOrder": [
+    "sweepDepthAtr",
+    "fvgWidthAtr",
+    "impulseAtr",
+    "plannedStopDistancePct",
+    "sourceAgeHours"
+  ],
+  "transform": "log1p then event-weighted standardization",
+  "target": "realized net PnL in USDT",
+  "penalty": 0.1,
+  "threshold": 0,
+  "mean": [
+    0.5099893663813387,
+    0.5439360130938088,
+    1.009267763123666,
+    1.310693064399627,
+    1.5007874002251467
+  ],
+  "scale": [
+    0.2139532970451204,
+    0.24596675057774547,
+    0.21917948818349672,
+    0.46875930014360523,
+    0.4814511577361749
+  ],
+  "coefficients": [
+    -2.409106770172121,
+    -0.5438253911857668,
+    -0.184127614322906,
+    -0.4908957573970693,
+    2.4734699271563167,
+    0.1588196391560613
+  ]
+}

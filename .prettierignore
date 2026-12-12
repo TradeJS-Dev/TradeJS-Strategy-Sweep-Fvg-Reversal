@@ -1,0 +1,8 @@
+dist/
+node_modules/
+yarn.lock
+.pnp.*
+.yarn/
+
+# Preserve the checksum of the frozen research artifact.
+src/ridge-model.json

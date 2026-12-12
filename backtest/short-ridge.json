@@ -1,0 +1,39 @@
+{
+  "INTERVAL": ["15"],
+  "LONG": [
+    {
+      "enable": false
+    }
+  ],
+  "SHORT": [
+    {
+      "enable": true
+    }
+  ],
+  "MAX_LOSS_VALUE": [10],
+  "RISK_FEE_RATE": [0.00055],
+  "RISK_SLIPPAGE_BPS": [0],
+  "RISK_MARKET_IMPACT_BPS": [0],
+  "SWEEP_FVG_CONTEXT_SWING_RADIUS": [2],
+  "SWEEP_FVG_LOCAL_SWING_RADIUS": [2],
+  "SWEEP_FVG_LEVEL_MAX_AGE_BARS": [96],
+  "SWEEP_FVG_BREAK_MAX_BARS": [8],
+  "SWEEP_FVG_RETEST_MAX_BARS": [12],
+  "SWEEP_FVG_ATR_PERIOD": [14],
+  "SWEEP_FVG_IMPULSE_MIN_ATR": [1],
+  "SWEEP_FVG_STOP_ATR_BUFFER": [0.2],
+  "SWEEP_FVG_TARGET_R": [2],
+  "RESEARCH_ENTRY_POLICY": [
+    {
+      "schema": "tradejs-research-entry-policy/v1",
+      "strategy": "SweepFvgReversal",
+      "mode": "current-gate",
+      "minQuality": 4,
+      "directions": ["SHORT"],
+      "rules": {
+        "LONG": null,
+        "SHORT": null
+      }
+    }
+  ]
+}
